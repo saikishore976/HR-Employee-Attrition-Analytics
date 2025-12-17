@@ -1,0 +1,11 @@
+Age,Attrition,Department,JobRole,MonthlyIncome,YearsAtCompany,OverTime
+34,Yes,Sales,Sales Executive,4500,3,Yes
+41,No,Research & Development,Research Scientist,6200,7,No
+29,Yes,Human Resources,HR Manager,3900,2,Yes
+38,No,Sales,Sales Executive,5800,6,No
+45,No,Research & Development,Manager,8200,12,No
+26,Yes,Sales,Sales Representative,3200,1,Yes
+33,No,Human Resources,HR Specialist,4800,5,No
+50,No,Research & Development,Manager,9000,15,No
+28,Yes,Sales,Sales Representative,3500,2,Yes
+42,No,Research & Development,Research Director,8800,10,No
